@@ -1,5 +1,7 @@
 # Glasslight 洱海改版
 
+[更新记录](CHANGELOG.md)
+
 面向一加平板 2 Pro、Arch Linux ARM 与 GNOME Shell 51 的应用启动台，基于 [eliotBenitez/glasslight](https://github.com/eliotBenitez/glasslight) `0c3515ef2ed956c765b5ab14832a0df596445dbc`，改版版本为 `22-erhai.3`。
 
 ## 操作
